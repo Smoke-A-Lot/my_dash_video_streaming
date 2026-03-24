@@ -1,0 +1,38 @@
+===========================================
+MOS Scoring Results - ITU-T BT.500
+===========================================
+
+MOS Scale:
+5 = Excellent  - No impairment
+4 = Good       - Slight impairment
+3 = Fair       - Noticeable impairment
+2 = Poor       - Annoying impairment
+1 = Bad        - Very annoying, unwatchable
+
+-------------------------------------------
+Scenario Results
+-------------------------------------------
+
+BASELINE:
+- DASH Bitrate: 4000 kbps
+- Buffering: None
+- Stalls: None
+- MOS Score: 5
+
+TBF (2.5 Mbps):
+- DASH Bitrate: 2672 kbps
+- Buffering: Yes
+- Stalls: No
+- MOS Score: 4
+
+HTB (2.5-5 Mbps):
+- DASH Bitrate: 3844 kbps
+- Buffering: Yes
+- Stalls: No
+- MOS Score: 4
+
+Policing (3.5 Mbps drop):
+- DASH Bitrate: 3594 kbps
+- Buffering: Yes
+- Stalls: Yes
+- MOS Score: 3

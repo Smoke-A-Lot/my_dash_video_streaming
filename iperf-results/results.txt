@@ -1,0 +1,44 @@
+iPerf3 Test Results - DASH Streaming Project
+===========================================
+
+Test Setup:
+- Server IP: 192.168.0.249
+- Client IP: 192.168.0.158
+- Protocol: TCP
+- Duration: 30 seconds
+- Target Bandwidth: 5 Mbps
+
+-------------------------------------------
+BASELINE (No Traffic Control)
+-------------------------------------------
+Average Throughput: 5.03 Mbits/sec
+Retransmissions: 0
+Cwnd: 258 KB
+Packet Loss: 0%
+
+-------------------------------------------
+SCENARIO 1: TBF (Token Bucket Filter)
+-------------------------------------------
+Rate: 2.5 Mbps | Burst: 20K | Latency: 50ms
+Average Throughput: 5.03 Mbits/sec
+Retransmissions: 0
+Cwnd: 123 KB
+Packet Loss: 0%
+
+-------------------------------------------
+SCENARIO 2: HTB (Hierarchical Token Bucket)
+-------------------------------------------
+Guaranteed: 2.5 Mbps | Maximum: 5 Mbps | Burst: 20K
+Average Throughput: 5.1 Mbits/sec
+Retransmissions: 0
+Cwnd: 216 KB
+Packet Loss: 0%
+
+-------------------------------------------
+SCENARIO 3: Traffic Policing (Client Ingress)
+-------------------------------------------
+Drop Rate: 3.5 Mbps | Burst: 100K
+Average Throughput:5.01 Mbits/sec
+Retransmissions:0
+Cwnd: 126 KB
+Packet Loss: 0%
